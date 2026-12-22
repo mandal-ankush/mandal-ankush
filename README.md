@@ -18,6 +18,7 @@ Potsdam (AIP).
 |---|---|
 | [Poisson-Solvers](https://github.com/mandal-ankush/Poisson-Solvers) | Parallel 3D Poisson solvers in C and MPI: Runge–Kutta–Legendre relaxation and multigrid |
 | [ParallelClumpFind](https://github.com/mandal-ankush/ParallelClumpFind) | Finds dense clumps in 3D data with C and MPI; same result for any number of processes |
+| [ClumpAnalysis](https://github.com/mandal-ankush/ClumpAnalysis) | Measures the mass, turbulence, gravity and star formation rate of these clumps, in Python |
 | [PLUTO self-gravity module](https://bitbucket.org/mankush/pluto-4.4-self-gravity-patch) | Cartesian self-gravity for the PLUTO code ([paper](https://doi.org/10.3847/1538-4365/aced0a)) |
 
 ## Private code
