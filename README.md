@@ -29,7 +29,7 @@ if you would like to test or use one.
 
 | Module | What it does |
 |---|---|
-| Spectral–multigrid Poisson solver | Self-gravity on spherical and cylindrical grids, tested on up to 4,096 cores ([paper](https://doi.org/10.3847/1538-4365/ae7e7a)) |
+| [Spectral–multigrid Poisson solver](https://github.com/mandal-ankush/Spectral-Multigrid-Solver) | Method and results, without the code: self-gravity on spherical and cylindrical grids, tested on up to 4,096 cores ([paper](https://doi.org/10.3847/1538-4365/ae7e7a)) |
 | Non-ideal MHD | Ambipolar diffusion and the Hall effect |
 | Boris-corrected HLLD solver | Riemann solver for strongly magnetized flows |
 | Multifluid dust | Several dust species coupled to gas, with implicit solvers for stiff drag |
